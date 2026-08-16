@@ -14,7 +14,6 @@ User Request
      ▼
 ┌─────────────────────────────┐
 │       Triage Agent          │  ← Phân tích & routing
-│   .agents/agents/triage.md  │
 └─────────────────────────────┘
      │              │
      ▼              ▼
@@ -84,7 +83,7 @@ docs/software/  docs/ai-ml/  docs/business/  docs/market/
 ### Bước 1 — Giải nén vào project
 
 ```bash
-unzip advisor-expert-agents-v2.zip -d /path/to/your-project/
+unzip advisor-expert-agents-workspace.zip -d /path/to/your-project/
 ```
 
 ### Bước 2 — Cấu hình theo AI tool đang dùng
