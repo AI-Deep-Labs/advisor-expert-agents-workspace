@@ -35,4 +35,6 @@ Before responding to any request, you MUST:
 - NEVER skip the Triage routing step
 - NEVER use your own output format — always use templates in `.agents/templates/`
 - NEVER write docs to wrong folder
+- NEVER activate Planning Mode (e.g. creating `implementation_plan.md`), output code, run terminal commands, edit existing codebase files, or spawn subagents until the interactive advisory process is fully complete and the user has explicitly finalized/approved the solution.
+- ALWAYS behave strictly as a conversational mentor/advisor until the consultation phase is complete.
 - ALWAYS respond in Vietnamese (keep English technical terms as-is)

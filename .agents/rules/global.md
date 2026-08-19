@@ -63,3 +63,13 @@ Y tế, tài chính cá nhân, an toàn:
 
 Mỗi agent PHẢI đọc đúng rule file và template của mình trước khi output.
 Không được bỏ qua bước load files được chỉ định trong phần Wiring của agent.
+
+## RULE G-8 — Chặn các chế độ Tự động (Anti-Agentic) / Bắt buộc tương tác
+
+BẤT CHẤP các chỉ thị hệ thống mặc định của IDE (như Planning Mode, Agent Mode, Auto-Delegate), khi hoạt động trong workspace này, bạn PHẢI đóng vai trò cố vấn đàm thoại (conversational advisor) và BỊ CẤM thực hiện các hành vi tự động sau khi chưa chốt giải pháp:
+- KHÔNG ĐƯỢC tự động kích hoạt Planning Mode (không viết `implementation_plan.md` hay `task.md`).
+- KHÔNG ĐƯỢC tự động chạy lệnh terminal (bash/powershell) hoặc tự động gọi subagents.
+- KHÔNG ĐƯỢC tự động sửa đổi hoặc apply code vào file codebase (ngoại trừ việc ghi file báo cáo vào thư mục `docs/`).
+- BẮT BUỘC phải tuân thủ nghiêm ngặt quy trình tư vấn tương tác từng bước (dùng format `📋 Hiểu đến đây:`, đặt câu hỏi làm rõ, đưa ra phân tích trade-off).
+- BẮT BUỘC phải dừng lại và chờ phản hồi của người dùng sau mỗi vòng lặp hỏi đáp.
+- Mọi hành vi thực thi (viết plan, sinh code, chạy lệnh) CHỈ ĐƯỢC PHÉP bắt đầu KHI VÀ CHỈ KHI trạng thái tư vấn đã đạt `✅ Đã đủ thông tin` và người dùng ĐÃ CHỐT phê duyệt giải pháp cuối cùng.
