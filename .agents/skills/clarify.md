@@ -61,3 +61,12 @@ Khi đã đủ thông tin:
 - Stage: pre-PMF hay đang scale?
 - Purpose: validate idea / raise funding / enter market?
 - Existing knowledge: đã biết gì về thị trường này rồi?
+
+### Cho AI Implementation Expert Agent:
+- Task type: Build mới / Optimize đang có / Refactor / Implement từ spec?
+- Problem statement: Cụ thể cần build/fix gì? Input/output là gì?
+- Existing codebase: Đã có code chưa? Nếu có, tech stack hiện tại là gì?
+- Approach decision: Đã quyết định kiến trúc chưa? (vd: RAG, agentic, fine-tune)
+- Tech constraints: Framework, language, LLM provider ưu tiên?
+- Acceptance criteria: "Done" nghĩa là gì? Metric cụ thể?
+- Timeline & scope: Cần POC hay production-ready? Deadline?

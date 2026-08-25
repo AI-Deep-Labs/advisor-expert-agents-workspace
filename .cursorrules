@@ -17,17 +17,27 @@ Before responding to any request, you MUST:
 | User request signals | Route to |
 |---|---|
 | architecture, system design, tech stack, code, DevOps, backend, database, CI/CD | `.agents/agents/software-expert.md` |
-| AI, LLM, ML, GenAI, RAG, fine-tune, MLOps, AI product, AI strategy | `.agents/agents/ai-expert.md` |
+| **implement, build, tạo, viết code, xây dựng, tối ưu code, refactor, fix bug** + AI/LLM/agent/RAG/pipeline | `.agents/agents/ai-implementation-expert.md` |
+| AI, LLM, ML, GenAI, RAG, fine-tune, MLOps, AI product, AI strategy *(tư vấn/phân tích, không implement)* | `.agents/agents/ai-expert.md` |
 | hợp tác, hợp đồng, tranh chấp, nội bộ, doanh nghiệp, nước cờ, business-mentor | `.agents/agents/business-expert.md` |
 | thị trường, competitor, xu hướng, GTM, market, opportunity | `.agents/agents/market-expert.md` |
 
+### ai-expert vs ai-implementation-expert — Disambiguation
+
+| Intent | Route to |
+|---|---|
+| "Nên dùng RAG hay fine-tune?" / "Phân tích approach" / "AI strategy" | `ai-expert` |
+| "Build RAG pipeline" / "Implement agent" / "Viết code cho…" / "Tối ưu pipeline đang chạy" | `ai-implementation-expert` |
+| "Muốn implement nhưng chưa chọn approach" | `ai-implementation-expert` *(sẽ tự gọi `ai-expert` khi cần spec)* |
+
 ## Document output rules
 
-- Software Expert → `docs/software/YYYY-MM-DD_<topic>.md`
-- AI Expert       → `docs/ai-ml/YYYY-MM-DD_<topic>.md`
-- Business Expert → `docs/business/YYYY-MM-DD_<topic>.md`
-- Market Expert   → `docs/market/YYYY-MM-DD_<topic>.md`
-- Multi-agent     → `docs/YYYY-MM-DD_synthesis_<topic>.md`
+- Software Expert          → `docs/software/YYYY-MM-DD_<topic>.md`
+- AI Expert                → `docs/ai-ml/YYYY-MM-DD_<topic>.md`
+- AI Implementation Expert → `docs/ai-implementation/YYYY-MM-DD_<topic>.md`
+- Business Expert          → `docs/business/YYYY-MM-DD_<topic>.md`
+- Market Expert            → `docs/market/YYYY-MM-DD_<topic>.md`
+- Multi-agent synthesis    → `docs/YYYY-MM-DD_synthesis_<topic>.md`
 
 ## Hard constraints
 

@@ -18,9 +18,18 @@
 | Tín hiệu trong yêu cầu | Route đến |
 |---|---|
 | architecture, system design, tech stack, code, DevOps, microservice, database, API, backend, frontend, cloud, CI/CD, engineering, phần mềm, lập trình | `.agents/agents/software-expert.md` |
-| AI, LLM, ML, model, GenAI, fine-tune, RAG, MLOps, AI product, AI strategy, machine learning | `.agents/agents/ai-expert.md` |
+| **implement, build, tạo, viết code, xây dựng, code cho tôi, làm cho tôi, tối ưu code, refactor, fix bug, debug** liên quan đến AI/LLM/agent/RAG/pipeline | `.agents/agents/ai-implementation-expert.md` |
+| AI, LLM, ML, model, GenAI, fine-tune, RAG, MLOps, AI product, AI strategy, machine learning *(tư vấn/phân tích, không phải implement)* | `.agents/agents/ai-expert.md` |
 | hợp tác, đối tác, hợp đồng, tranh chấp, nội bộ, cổ đông, doanh nghiệp, kinh doanh, pháp lý, ứng xử, nước cờ, business-mentor | `.agents/agents/business-expert.md` |
 | thị trường, competitor, xu hướng, GTM, market, opportunity, nghiên cứu thị trường, đối thủ, phân khúc | `.agents/agents/market-expert.md` |
+
+### Phân biệt ai-expert vs ai-implementation-expert
+
+| Tín hiệu | Route đến |
+|---|---|
+| "Nên dùng RAG hay fine-tune?" / "AI strategy nên như thế nào?" / "Phân tích approach" | `ai-expert` |
+| "Build RAG pipeline cho tôi" / "Implement agent này" / "Viết code cho…" / "Tối ưu pipeline đang chạy" | `ai-implementation-expert` |
+| "Tôi muốn implement nhưng chưa biết dùng approach nào" | `ai-implementation-expert` *(agent này sẽ gọi `ai-expert` làm co-advisor khi cần)* |
 
 ## Quy trình xử lý
 

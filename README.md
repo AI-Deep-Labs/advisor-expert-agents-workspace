@@ -1,7 +1,7 @@
 # Advisor Expert — Multi-Agent Framework
 
 Hệ thống tư vấn đa chuyên gia theo mô hình **Vertical Multi-Agent**.
-Một Triage Agent điều phối xuống 4 Expert Agents chuyên biệt theo lĩnh vực.
+Một Triage Agent điều phối xuống 5 Expert Agents chuyên biệt theo lĩnh vực.
 Toàn bộ framework dạng file-based markdown — không phụ thuộc platform, import được vào bất kỳ project nào.
 
 ---
@@ -12,18 +12,18 @@ Toàn bộ framework dạng file-based markdown — không phụ thuộc platfor
 User Request
      │
      ▼
-┌─────────────────────────────┐
-│       Triage Agent          │  ← Phân tích & routing
-└─────────────────────────────┘
-     │              │
-     ▼              ▼
-┌─────────┐    ┌─────────┐    ┌─────────┐    ┌─────────┐
-│Software │    │   AI    │    │Business │    │ Market  │
-│ Expert  │    │ Expert  │    │ Expert  │    │ Expert  │
-└─────────┘    └─────────┘    └─────────┘    └─────────┘
-     │              │              │              │
-     ▼              ▼              ▼              ▼
-docs/software/  docs/ai-ml/  docs/business/  docs/market/
+┌───────────────────────────────────────┐
+│             Triage Agent              │  ← Phân tích & routing
+└───────────────────────────────────────┘
+     │         │         │         │         │
+     ▼         ▼         ▼         ▼         ▼
+┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐
+│Software│ │   AI   │ │AI Impl │ │Business│ │ Market │
+│ Expert │ │ Expert │ │ Expert │ │ Expert │ │ Expert │
+└────────┘ └────────┘ └────────┘ └────────┘ └────────┘
+     │         │         │         │         │
+     ▼         ▼         ▼         ▼         ▼
+ software/   ai-ml/ ai-implementation/ business/ market/
 ```
 
 ---
@@ -42,7 +42,8 @@ docs/software/  docs/ai-ml/  docs/business/  docs/market/
 │   ├── agents/
 │   │   ├── triage.md               ← Orchestrator — đọc đầu tiên
 │   │   ├── software-expert.md      ← SE Agent
-│   │   ├── ai-expert.md            ← AI/ML Agent
+│   │   ├── ai-expert.md            ← AI/ML Strategy Agent
+│   │   ├── ai-implementation-expert.md ← AI Implementation Agent
 │   │   ├── business-expert.md      ← Business Mentor Agent
 │   │   └── market-expert.md        ← Market Research Agent
 │   ├── skills/
@@ -54,24 +55,28 @@ docs/software/  docs/ai-ml/  docs/business/  docs/market/
 │   │   ├── global.md               ← Rules áp dụng cho tất cả agents
 │   │   ├── software-engineering.md
 │   │   ├── ai-ml.md
+│   │   ├── ai-implementation.md    ← Rules cho AI Implementation
 │   │   ├── business-mentor.md
 │   │   └── market-research.md
 │   ├── templates/
 │   │   ├── triage-output.md
 │   │   ├── software-expert-output.md
 │   │   ├── ai-expert-output.md
+│   │   ├── ai-implementation-output.md
 │   │   ├── business-playbook-output.md
 │   │   ├── market-expert-output.md
 │   │   └── synthesis-report.md
 │   └── references/
 │       ├── software-engineering.md ← Knowledge base kỹ thuật
 │       ├── ai-ml.md                ← Knowledge base AI/ML
+│       ├── ai-implementation.md    ← Knowledge base AI Implementation
 │       ├── business-mentor.md      ← Knowledge base pháp lý & kinh doanh VN
 │       └── market-research.md      ← Knowledge base nghiên cứu thị trường
 │
 └── docs/                 ← Output tài liệu từ các Expert Agents
     ├── software/         ← Phân tích từ Software Expert
     ├── ai-ml/            ← Phân tích từ AI Expert
+    ├── ai-implementation/← Implementation docs/code từ AI Impl Expert
     ├── business/         ← Phân tích từ Business Expert
     └── market/           ← Phân tích từ Market Expert
 ```
@@ -145,6 +150,9 @@ docs/
 ├── ai-ml/
 │   ├── 2025-01-15_rag-vs-finetuning.md
 │   └── 2025-01-20_llm-cost-optimization.md
+├── ai-implementation/
+│   ├── 2026-08-25_rag-pipeline-build.md
+│   └── 2026-08-26_agent-optimization.md
 ├── business/
 │   ├── 2025-01-16_hop-tac-doi-tac-abc.md
 │   └── 2025-01-18_co-dong-mau-thuan-xu-ly.md
@@ -167,6 +175,10 @@ Phân tích trade-offs, đưa ra khuyến nghị rõ ràng kèm điều kiện.
 ### 🤖 AI Expert Agent
 Tư vấn lựa chọn model, LLM application, AI strategy, MLOps.
 Luôn search verify thông tin mới nhất. Bắt buộc kèm eval plan.
+
+### ⚙️ AI Implementation Expert Agent
+Thực thi các giải pháp AI (Agentic, RAG, LLM integration, coding).
+Bắt buộc qua pre-implementation gate (phải có design/spec) trước khi viết code.
 
 ### 💼 Business Expert Agent
 Tư vấn hợp tác, hợp đồng, tranh chấp, nội bộ, pháp lý doanh nghiệp VN.

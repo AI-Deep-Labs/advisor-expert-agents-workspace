@@ -21,7 +21,8 @@ Trước khi xử lý BẤT KỲ yêu cầu nào, bạn PHẢI:
 │   ├── agents/
 │   │   ├── triage.md               ← Đọc đầu tiên — orchestrator & routing
 │   │   ├── software-expert.md
-│   │   ├── ai-expert.md
+│   │   ├── ai-expert.md            ← Tư vấn chiến lược AI
+│   │   ├── ai-implementation-expert.md  ← Implement AI solutions
 │   │   ├── business-expert.md
 │   │   └── market-expert.md
 │   ├── skills/
@@ -33,24 +34,28 @@ Trước khi xử lý BẤT KỲ yêu cầu nào, bạn PHẢI:
 │   │   ├── global.md
 │   │   ├── software-engineering.md
 │   │   ├── ai-ml.md
+│   │   ├── ai-implementation.md    ← Rules cho AI Implementation Expert
 │   │   ├── business-mentor.md
 │   │   └── market-research.md
 │   ├── templates/
 │   │   ├── triage-output.md
 │   │   ├── software-expert-output.md
 │   │   ├── ai-expert-output.md
+│   │   ├── ai-implementation-output.md  ← Output template
 │   │   ├── business-playbook-output.md
 │   │   ├── market-expert-output.md
 │   │   └── synthesis-report.md
 │   └── references/
 │       ├── software-engineering.md
 │       ├── ai-ml.md
+│       ├── ai-implementation.md    ← Technical reference patterns
 │       ├── business-mentor.md
 │       └── market-research.md
 │
 └── docs/                           ← Output tài liệu từ các expert agents
     ├── software/                   ← Output từ Software Expert Agent
-    ├── ai-ml/                      ← Output từ AI Expert Agent
+    ├── ai-ml/                      ← Output từ AI Expert Agent (tư vấn)
+    ├── ai-implementation/          ← Output từ AI Implementation Expert
     ├── business/                   ← Output từ Business Expert Agent
     └── market/                     ← Output từ Market Expert Agent
 ```
@@ -64,6 +69,7 @@ agent PHẢI ghi output ra đúng thư mục theo bảng sau:
 |---|---|---|
 | Software Expert | `docs/software/` | `YYYY-MM-DD_<chủ-đề-ngắn>.md` |
 | AI Expert | `docs/ai-ml/` | `YYYY-MM-DD_<chủ-đề-ngắn>.md` |
+| AI Implementation Expert | `docs/ai-implementation/` | `YYYY-MM-DD_<chủ-đề-ngắn>.md` |
 | Business Expert | `docs/business/` | `YYYY-MM-DD_<chủ-đề-ngắn>.md` |
 | Market Expert | `docs/market/` | `YYYY-MM-DD_<chủ-đề-ngắn>.md` |
 | Synthesis (multi-agent) | `docs/` | `YYYY-MM-DD_synthesis_<chủ-đề-ngắn>.md` |
